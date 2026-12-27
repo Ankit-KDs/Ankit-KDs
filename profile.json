@@ -1,0 +1,81 @@
+{
+  "username": "Ankit-KDs",
+  "name": "Ankit Kumar",
+  "accent": "#ff7a45",
+  "roles": [
+    "Backend & Full-Stack Dev",
+    "Spring Boot & Java",
+    "React & MySQL"
+  ],
+  "chips": [
+    "@Ankit-KDs",
+    "shipping in public"
+  ],
+  "headlines": [
+    "I build scalable backend & full-stack apps.",
+    "Java, Spring Boot, React & MySQL projects.",
+    "Solving real-world problems in public."
+  ],
+  "about": "Backend and full-stack developer building web apps with Java, Spring Boot, React, and MySQL. From B2B pricing engines and civic complaint portals to real-time blood donor matching.",
+  "now": "shipping BloodRed404, PriceMatrix, and my developer portfolio.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "my-portfolio-ankit-939e",
+      "url": "https://my-portfolio-ankit-939e.vercel.app"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/ankitkumar0917",
+      "url": "https://www.linkedin.com/in/ankitkumar0917"
+    },
+    {
+      "kind": "leetcode",
+      "label": "LeetCode",
+      "handle": "u/ankit9884",
+      "url": "https://leetcode.com/u/ankit9884/"
+    }
+  ],
+  "work_subtitle": "featured builds",
+  "projects": [
+    {
+      "repo": "BloodRed404",
+      "description": "Connects blood donors with hospitals via smart zone-based geo-matching and urgency.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "PriceMatrix",
+      "description": "B2B pricing & quotation engine with Spring Boot, MySQL/TiDB, Flyway, and row locking.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "SmartCity-Complaint-Management-System",
+      "description": "Civic complaint portal with GPS intake, SLA escalation, and role-based dashboards.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Collaborative-Learning-Platform",
+      "description": "AI peer learning platform with study groups, verified Q&A, and Gemini quizzes.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "java",
+    "spring",
+    "js",
+    "react",
+    "mysql",
+    "docker",
+    "tailwind",
+    "vite",
+    "html",
+    "css",
+    "git"
+  ]
+}
